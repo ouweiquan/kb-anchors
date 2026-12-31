@@ -1,0 +1,9 @@
+{
+ "published_at": "2027-01-03T02:50:01+0800",
+ "sha256": "666017e51e327834ead493248a0f4e05cc6f8f4984197cd76172842490b504b9",
+ "source": "vm:panel/web/data.json",
+ "now": "2027-01-03 02:49:08",
+ "last_bar": "2027-01-03 02:40",
+ "freshness_note": "GitHub raw CDN 有缓存；显示的时间可能比 published_at 早 5–10 分钟",
+ "consumer": "手机/外部：https://raw.githubusercontent.com/ouweiquan/kb-anchors/live/data.json"
+}
