@@ -1,30 +1,30 @@
 {
- "generated_at": "2026-12-31T21:25:05",
+ "generated_at": "2026-12-31T22:25:06",
  "source": "vm:/home/user/Doubao/chats/38453623582168322/kb-lab",
  "note": "台账全量不进 git：这里只放尾段2000行+最近7天日文件+看板快照，完整还原靠日文件与本地/VM备份",
  "files": {
   "MANIFEST.json": {
-   "sha256": "f8e0fc3c4664ca3dd5be2a25623f50ae25a033e5cb79c864cfab717b465dcc0c",
-   "bytes": 1020
+   "sha256": "10aa9963a59028af107f7155de35ad56f13bc56bd20416f6ac8f4c686038a877",
+   "bytes": 1021
   },
   "data.json": {
-   "sha256": "ce42bd64ad968b7682a57c84acdbb54f9b43435a9bff63f485a3fc666eb27a6a",
-   "bytes": 137637
+   "sha256": "55d7fa4d2625944b8cdd4677f76faf1637b873c4fe468687eb78316d6bea5833",
+   "bytes": 138525
   },
   "ledger_tail.csv": {
-   "sha256": "877139ea56fc4e0a797f81bcf940a9883c02af89f2e9a62329e93352f877be2d",
-   "bytes": 57008
+   "sha256": "c7926adf51b381ed7e8595bbaf7b65ab1f979b194b88a051d27d830e0070bd8d",
+   "bytes": 57005
   },
   "day/BTCUSDT-5m-2026-12-30.csv": {
    "sha256": "7c43884962c6b0bb0cc4aaf5c8754a643ca2d3a0cc1ce4c0ebf33f9cbb92741b",
    "bytes": 44091
   },
   "day/BTCUSDT-5m-2026-12-31.csv": {
-   "sha256": "47313c3b3bdefb9abed86a8509236bd7f598cbbb436115a7311cf97653250946",
-   "bytes": 39404
+   "sha256": "dc395ff35805aa730c5fde20d449e52772a1dc0ae7989947c2f0d0da4e5fc797",
+   "bytes": 41246
   }
  },
- "ledger_total_rows": 311520,
- "ledger_last_root": "TH-261231-2115-01",
- "ledger_last_seq": "311841"
+ "ledger_total_rows": 311532,
+ "ledger_last_root": "TH-261231-2215-01",
+ "ledger_last_seq": "311853"
 }
