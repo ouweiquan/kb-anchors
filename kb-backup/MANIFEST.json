@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-31T20:33:15",
+ "generated_at": "2026-12-31T20:33:52",
  "source": "vm:/home/user/Doubao/chats/38453623582168322/kb-lab",
  "note": "台账全量不进 git：这里只放尾段2000行+最近7天日文件+看板快照，完整还原靠日文件与本地/VM备份",
  "files": {
   "MANIFEST.json": {
-   "sha256": "aacf611056484f0597e6c4e19bb23f406411cf6a79fb52b10ff76d4d5517c1e2",
-   "bytes": 899
+   "sha256": "0e239d717db030f2d3c00206028340bdb01b576a7c9e32a44ccb0df40e3fda3a",
+   "bytes": 898
+  },
+  "data.json": {
+   "sha256": "869a34c1286a308166ed8cc94b5ed79ea7c92789d7e8fc4a3154f8ae61bf8006",
+   "bytes": 137159
   },
   "ledger_tail.csv": {
    "sha256": "31d8b710f5790855dd746ff9c1e2535533cc4ce631752aed54c90506d9c7e5dc",
